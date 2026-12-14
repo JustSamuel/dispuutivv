@@ -2340,10 +2340,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"caniuse-lite@npm:^1.0.30001828, caniuse-lite@npm:^1.0.30001829":
+"caniuse-lite@npm:^1.0.30001828":
   version: 1.0.30001832
   resolution: "caniuse-lite@npm:1.0.30001832"
   checksum: 10c0/089f61c4378c44f1bd9d699e3a9c4527e405473645f64fc830c3ffeaf783beb8c86e384b9d261d42d4b0739a4d99bd486527c70e257a536601e6aa013127bf28
+  languageName: node
+  linkType: hard
+
+"caniuse-lite@npm:^1.0.30001832":
+  version: 1.0.30001833
+  resolution: "caniuse-lite@npm:1.0.30001833"
+  checksum: 10c0/760741827b5332fd679e1ccf71c59dcb627b9b3da80d84a26cffd1d033d0e894eb63346ab1aa965fa8dfe80db5007e56b20b7627bad108ce1c4c3dbcccf4c258
   languageName: node
   linkType: hard
 
@@ -2640,18 +2647,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cssnano@npm:^10.0.1":
-  version: 10.0.1
-  resolution: "cssnano@npm:10.0.1"
+"cssnano@npm:^10.1.1":
+  version: 10.1.1
+  resolution: "cssnano@npm:10.1.1"
   dependencies:
     "@colordx/core": "npm:^7.5.0"
     "@csstools/css-tokenizer": "npm:^4.0.3"
     browserslist: "npm:^4.29.6"
-    caniuse-lite: "npm:^1.0.30001829"
+    caniuse-lite: "npm:^1.0.30001832"
     postcss-calc: "npm:^11.3.0"
   peerDependencies:
     postcss: ^8.5.34
-  checksum: 10c0/3933cd22cd722a267586c94001cc5edcbb903dd7faada8d072e60ba651a69a9db5de00a671dc9b40353fcbdba7817d095afb82e2b5214f8166fd36986620e2eb
+  checksum: 10c0/bd1dbdcbec588f1a43b59d86d2d318252a8e0688bc568c73aba9b244393f8d587d3f3c8e41e400f9fd12c2645484f89c80ea6f65d97125325e330793e73b3a2a
   languageName: node
   linkType: hard
 
@@ -4775,7 +4782,7 @@ __metadata:
     browser-sync: "npm:3.0.4"
     chokidar: "npm:6.0.1"
     concurrently: "npm:10.1.0"
-    cssnano: "npm:^10.0.1"
+    cssnano: "npm:^10.1.1"
     jquery: "npm:^4.1.0"
     parcel: "npm:^2.16.4"
     postcss: "npm:^8.5.35"
