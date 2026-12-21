@@ -40,10 +40,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@colordx/core@npm:^7.5.0":
-  version: 7.5.0
-  resolution: "@colordx/core@npm:7.5.0"
-  checksum: 10c0/c7aa2ce474346f3091c279b71ada501fa07f38fc8fcda6d770e515c36dc2e273c3645b05c31989dbd85cbeed863c1c072d7eec82ea4bda3a266bc4126413a4d7
+"@colordx/core@npm:^7.6.0":
+  version: 7.6.0
+  resolution: "@colordx/core@npm:7.6.0"
+  checksum: 10c0/c2499c186ed57c46d72a8b6d3435eca326153c1a616fba3b919fde6232d71900673e144b0eb9dba51bbb6cb6ce3e26761ffaf95e0ed6052ca4c46e821e726cdc
   languageName: node
   linkType: hard
 
@@ -2347,10 +2347,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"caniuse-lite@npm:^1.0.30001832":
-  version: 1.0.30001833
-  resolution: "caniuse-lite@npm:1.0.30001833"
-  checksum: 10c0/760741827b5332fd679e1ccf71c59dcb627b9b3da80d84a26cffd1d033d0e894eb63346ab1aa965fa8dfe80db5007e56b20b7627bad108ce1c4c3dbcccf4c258
+"caniuse-lite@npm:^1.0.30001835":
+  version: 1.0.30001835
+  resolution: "caniuse-lite@npm:1.0.30001835"
+  checksum: 10c0/e471c4c5becc8e4d9c2339ca024c5a190a6dcbb092d91b07f2e444d4df0cc9006b482c395e7f16a3650176ce1bb7e285348797d7191d32487ddd69d0b13af95b
   languageName: node
   linkType: hard
 
@@ -2647,18 +2647,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cssnano@npm:^10.1.1":
-  version: 10.1.1
-  resolution: "cssnano@npm:10.1.1"
+"cssnano@npm:^10.2.0":
+  version: 10.2.0
+  resolution: "cssnano@npm:10.2.0"
   dependencies:
-    "@colordx/core": "npm:^7.5.0"
+    "@colordx/core": "npm:^7.6.0"
     "@csstools/css-tokenizer": "npm:^4.0.3"
     browserslist: "npm:^4.29.6"
-    caniuse-lite: "npm:^1.0.30001832"
+    caniuse-lite: "npm:^1.0.30001835"
     postcss-calc: "npm:^11.3.0"
   peerDependencies:
-    postcss: ^8.5.34
-  checksum: 10c0/bd1dbdcbec588f1a43b59d86d2d318252a8e0688bc568c73aba9b244393f8d587d3f3c8e41e400f9fd12c2645484f89c80ea6f65d97125325e330793e73b3a2a
+    postcss: ^8.5.35
+  checksum: 10c0/e7492f3eab70490a9aab2c80bac85d7a4a5147fd313a3849f13ef634412e34d2c483f2c2502941d4170e0b7fe24bfadad2d516f6141f557709e1fc7bdb9cd633
   languageName: node
   linkType: hard
 
@@ -4782,7 +4782,7 @@ __metadata:
     browser-sync: "npm:3.0.4"
     chokidar: "npm:6.0.1"
     concurrently: "npm:10.1.0"
-    cssnano: "npm:^10.1.1"
+    cssnano: "npm:^10.2.0"
     jquery: "npm:^4.1.0"
     parcel: "npm:^2.16.4"
     postcss: "npm:^8.5.35"
