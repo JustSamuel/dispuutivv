@@ -4788,7 +4788,7 @@ __metadata:
     postcss: "npm:^8.5.35"
     prettier: "npm:3.10.3"
     pug: "npm:^3.0.4"
-    sass: "npm:^2.1.0"
+    sass: "npm:^2.3.0"
     sharp: "npm:^0.33.5"
     shelljs: "npm:0.10.0"
     svgo: "npm:^4"
@@ -4852,9 +4852,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:^2.1.0":
-  version: 2.1.0
-  resolution: "sass@npm:2.1.0"
+"sass@npm:^2.3.0":
+  version: 2.3.0
+  resolution: "sass@npm:2.3.0"
   dependencies:
     "@parcel/watcher": "npm:^2.4.1"
     chokidar: "npm:^5.0.0"
@@ -4865,7 +4865,7 @@ __metadata:
       optional: true
   bin:
     sass: sass.js
-  checksum: 10c0/49142cd1c6b291b0e9e39e80a4d65054770be808487b6cc6efce9634ef8ad63eb02fe4a07b334238ecb190dd68381c1c7e871931fa974576468ebd595b99d178
+  checksum: 10c0/c3422d19d67ce44457f78d447692dd90bcdaad4892dda5bdc40897e068a02fe198903c82b8024598b95ba934bd87a651eeb27b23821f4b85cf78a7ba27638285
   languageName: node
   linkType: hard
 
