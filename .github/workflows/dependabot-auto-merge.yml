@@ -18,5 +18,19 @@ jobs:
             actions: write
         with:
             auto-approve: true
-            auto-merge: true
-            merge-method: 'squash'
+            auto-merge: false
+
+    # Merges made with GITHUB_TOKEN do not trigger push workflows, so auto-merge is
+    # enabled with a personal token to make the merge run CI and the deploy.
+    # DEPENDABOT_MERGE_TOKEN must be a Dependabot secret, not an Actions secret.
+    auto-merge:
+        needs: dependabot
+        if: ${{ github.actor == 'dependabot[bot]' && github.event.pull_request.user.login == 'dependabot[bot]' }}
+        runs-on: ubuntu-latest
+        permissions: {}
+        steps:
+            - name: Enable auto-merge
+              env:
+                  GH_TOKEN: ${{ secrets.DEPENDABOT_MERGE_TOKEN }}
+                  PR_URL: ${{ github.event.pull_request.html_url }}
+              run: gh pr merge --auto --squash "$PR_URL"
