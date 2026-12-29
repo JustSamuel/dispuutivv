@@ -9,6 +9,10 @@ updates:
               patterns:
                   - "parcel"
                   - "@parcel/*"
+      ignore:
+          # @parcel/transformer-image only accepts sharp ^0.33.5
+          - dependency-name: "sharp"
+            versions: [">=0.34.0"]
     - package-ecosystem: "github-actions"
       directory: /
       schedule:
